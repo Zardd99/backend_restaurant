@@ -348,7 +348,7 @@
     "supports-color": "^11.0.0",
     "supports-preserve-symlinks-flag": "^1.0.0",
     "tapable": "^2.2.3",
-    "tar": "^7.4.3",
+    "tar": "^8.0.0",
     "tinyglobby": "^0.2.14",
     "to-regex-range": "^5.0.1",
     "toidentifier": "^1.0.1",
